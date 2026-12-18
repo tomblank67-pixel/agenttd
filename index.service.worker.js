@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797533278|17527045';
+const CACHE_VERSION = '1797607386|26660636';
 /** @type {string} */
 const CACHE_PREFIX = 'AgentTD-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
